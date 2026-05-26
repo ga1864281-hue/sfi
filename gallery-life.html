@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery & Life @ RIT | SFI Admission Helpdesk</title>
+  <meta name="description" content="Explore campus life, student activities, and photo galleries of Rajiv Gandhi Institute of Technology (RIT), Kottayam, presented by SFI.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header / Fixed Navbar -->
+  <header class="nav-panel">
+    <div class="container nav-container">
+      <a href="https://rit-sfi.pages.dev" class="nav-brand" aria-label="SFI RIT Kottayam Portal Home">
+        <div class="brand-badge">SFI</div>
+        <div class="brand-text">
+          <span class="brand-title">Student's Federation of India</span>
+          <span class="brand-subtitle">Rajiv Gandhi Institute of Technology, Kottayam</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="last-rank.html" class="nav-link">Last Ranks</a>
+        <a href="dept-contacts.html" class="nav-link">Dept Contacts</a>
+        <a href="hod-list.html" class="nav-link">HOD List</a>
+        <a href="curriculum.html" class="nav-link">Curriculum</a>
+        <a href="hostel.html" class="nav-link">Hostel</a>
+        <a href="gallery-life.html" class="nav-link active">Gallery & Life</a>
+        <a href="https://rit-sfi.pages.dev" class="glass-button glass-button-sm">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+          Back to Home
+        </a>
+      </nav>
+
+      <!-- Hamburger Menu for Mobile -->
+      <button class="hamburger" id="hamburger-btn" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="mobile-nav-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Menu -->
+  <div class="mobile-nav" id="mobile-nav-menu" aria-label="Mobile Navigation">
+    <a href="last-rank.html">Last Ranks</a>
+    <a href="dept-contacts.html">Dept Contacts</a>
+    <a href="hod-list.html">HOD List</a>
+    <a href="curriculum.html">Curriculum</a>
+    <a href="hostel.html">Hostel</a>
+    <a href="gallery-life.html" class="active">Gallery & Life</a>
+    <a href="https://rit-sfi.pages.dev" class="glass-button">Back to Home</a>
+  </div>
+
+  <!-- Main Content -->
+  <main class="container section-padding animate-fade-in">
+    
+    <!-- Hero / Header Section -->
+    <div class="page-header">
+      <div class="page-badge">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+          <circle cx="12" cy="13" r="4"></circle>
+        </svg>
+        RIT Campus Experience
+      </div>
+      <h1 class="page-title font-display text-gradient">Gallery & Life @ RIT</h1>
+      <p class="page-subtitle">Immerse yourself in the scenic spaces, academic vibrancy, and thrilling culture that define student life at Rajiv Gandhi Institute of Technology, Kottayam.</p>
+    </div>
+
+    <!-- Gallery Section -->
+    <section aria-label="RIT Media Gallery">
+      <!-- Gallery Category Filters -->
+      <div class="gallery-filters animate-slide-up delay-1">
+        <button class="gallery-filter-btn active" data-filter="all">All</button>
+        <button class="gallery-filter-btn" data-filter="campus">Campus</button>
+        <button class="gallery-filter-btn" data-filter="events">Events</button>
+        <button class="gallery-filter-btn" data-filter="hostel">Hostel Life</button>
+        <button class="gallery-filter-btn" data-filter="academics">Academics</button>
+        <button class="gallery-filter-btn" data-filter="sports">Sports</button>
+      </div>
+
+      <!-- Photo Grid -->
+      <div class="gallery-grid animate-slide-up delay-2">
+        <!-- Card 1 -->
+        <div class="gallery-card glass-panel glass-panel-hover" data-category="campus">
+          <div class="gallery-img-wrapper">
+            <img class="gallery-img" src="assets/campus_main_block.png" alt="RIT Campus Main Block Heritage Architecture" loading="lazy">
+            <div class="gallery-overlay">
+              <span class="gallery-tag">Campus</span>
+              <h3 class="gallery-card-title">Main Block Heritage</h3>
+              <p class="gallery-card-desc">Lush tropical surroundings and elegant traditional building design.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="gallery-card glass-panel glass-panel-hover" data-category="events">
+          <div class="gallery-img-wrapper">
+            <img class="gallery-img" src="assets/college_fest.png" alt="Dyuthi College Fest Main Stage Celebrations" loading="lazy">
+            <div class="gallery-overlay">
+              <span class="gallery-tag">Events</span>
+              <h3 class="gallery-card-title">Dyuthi Multi-Fest</h3>
+              <p class="gallery-card-desc">Vibrant laser lights and dynamic stage shows at the annual fest.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="gallery-card glass-panel glass-panel-hover" data-category="campus">
+          <div class="gallery-img-wrapper">
+            <img class="gallery-img" src="assets/campus_woods.png" alt="Students sitting in campus woods hangout spot" loading="lazy">
+            <div class="gallery-overlay">
+              <span class="gallery-tag">Campus</span>
+              <h3 class="gallery-card-title">The Woods Hangout</h3>
+              <p class="gallery-card-desc">A peaceful pathway shaded by tall trees, favorite for student talks.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="gallery-card glass-panel glass-panel-hover" data-category="academics">
+          <div class="gallery-img-wrapper">
+            <img class="gallery-img" src="assets/tech_workshop.png" alt="Engineering students working in electronics lab" loading="lazy">
+            <div class="gallery-overlay">
+              <span class="gallery-tag">Academics</span>
+              <h3 class="gallery-card-title">Innovation Labs</h3>
+              <p class="gallery-card-desc">Advanced robotics prototypes and interactive hands-on coding labs.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="gallery-card glass-panel glass-panel-hover" data-category="hostel">
+          <div class="gallery-img-wrapper">
+            <img class="gallery-img" src="assets/hostel_life.png" alt="Hostel students sharing food and laughing" loading="lazy">
+            <div class="gallery-overlay">
+              <span class="gallery-tag">Hostel Life</span>
+              <h3 class="gallery-card-title">Hostel Evenings</h3>
+              <p class="gallery-card-desc">Bonding over late night dinners and warm lights at the dorms.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="gallery-card glass-panel glass-panel-hover" data-category="sports">
+          <div class="gallery-img-wrapper">
+            <img class="gallery-img" src="assets/college_sports.png" alt="Students playing football on sports ground" loading="lazy">
+            <div class="gallery-overlay">
+              <span class="gallery-tag">Sports</span>
+              <h3 class="gallery-card-title">Sports Arena</h3>
+              <p class="gallery-card-desc">Intense college matches on our sprawling green football grounds.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox-modal" class="lightbox-modal" role="dialog" aria-modal="true" aria-label="Image Viewport">
+      <div class="lightbox-container">
+        <!-- Close Button -->
+        <button id="lightbox-close" class="lightbox-btn lightbox-close" aria-label="Close image display">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+
+        <!-- Image -->
+        <img id="lightbox-img" class="lightbox-img" src="" alt="Enlarged gallery display">
+
+        <!-- Navigation Buttons -->
+        <button id="lightbox-prev" class="lightbox-btn lightbox-prev" aria-label="Previous image">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </button>
+        <button id="lightbox-next" class="lightbox-btn lightbox-next" aria-label="Next image">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+
+        <!-- Caption -->
+        <div class="lightbox-caption-bar">
+          <div id="lightbox-title" class="lightbox-title">Image Title</div>
+          <div id="lightbox-desc" class="lightbox-desc">Image description description.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Instagram handles / Life @ RIT Section -->
+    <section aria-label="Instagram Links">
+      <div class="section-title-wrapper animate-slide-up delay-3">
+        <div class="page-badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+          Social Media Hub
+        </div>
+        <h2 class="font-display text-gradient" style="font-size: clamp(2rem, 5vw, 3rem); margin-bottom: 0.5rem;">Connect with Life @ RIT</h2>
+        <p class="page-subtitle">Stay updated with instant student announcements, campus achievements, and fests by following our official handles.</p>
+      </div>
+
+      <div class="instagram-grid animate-slide-up delay-4">
+        <!-- SFI RIT Unit Card -->
+        <div class="instagram-card glass-panel">
+          <div class="instagram-card-body">
+            <div class="instagram-avatar-wrapper">
+              <div class="instagram-avatar">
+                <div class="instagram-avatar-placeholder">SFI</div>
+              </div>
+              <div class="instagram-badge-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+              </div>
+            </div>
+            <h3 class="instagram-name">SFI RIT Unit</h3>
+            <span class="instagram-handle">@sfi_rit_</span>
+            <p class="instagram-desc">Official page of Students' Federation of India, Rajiv Gandhi Institute of Technology Unit. Serving students since inception.</p>
+            <div class="instagram-stats">
+              <div class="stat-item">
+                <span class="stat-val">4.8k</span>
+                <span class="stat-lbl">Followers</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-val">342</span>
+                <span class="stat-lbl">Posts</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-val">120</span>
+                <span class="stat-lbl">Following</span>
+              </div>
+            </div>
+            <a href="https://instagram.com/sfi_rit_" target="_blank" rel="noopener noreferrer" class="action-btn instagram-btn">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-right:0.25rem;">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+              Follow @sfi_rit_
+            </a>
+          </div>
+        </div>
+
+        <!-- Dyuthi RIT Fest Card -->
+        <div class="instagram-card glass-panel">
+          <div class="instagram-card-body">
+            <div class="instagram-avatar-wrapper">
+              <div class="instagram-avatar">
+                <div class="instagram-avatar-placeholder" style="background: linear-gradient(135deg, #a855f7 0%, #ff3131 100%);">DY</div>
+              </div>
+              <div class="instagram-badge-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+              </div>
+            </div>
+            <h3 class="instagram-name">Dyuthi RIT</h3>
+            <span class="instagram-handle">@dyuthi_rit</span>
+            <p class="instagram-desc">The annual flagship multi-cultural & technical fest hosted by RIT Kottayam. Experience the spark of college events.</p>
+            <div class="instagram-stats">
+              <div class="stat-item">
+                <span class="stat-val">7.2k</span>
+                <span class="stat-lbl">Followers</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-val">186</span>
+                <span class="stat-lbl">Posts</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-val">84</span>
+                <span class="stat-lbl">Following</span>
+              </div>
+            </div>
+            <a href="https://instagram.com/dyuthi_rit" target="_blank" rel="noopener noreferrer" class="action-btn instagram-btn">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-right:0.25rem;">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+              Follow @dyuthi_rit
+            </a>
+          </div>
+        </div>
+
+        <!-- RIT Kottayam Official Card -->
+        <div class="instagram-card glass-panel">
+          <div class="instagram-card-body">
+            <div class="instagram-avatar-wrapper">
+              <div class="instagram-avatar">
+                <div class="instagram-avatar-placeholder" style="background: linear-gradient(135deg, #3b82f6 0%, #10b981 100%);">RIT</div>
+              </div>
+              <div class="instagram-badge-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+              </div>
+            </div>
+            <h3 class="instagram-name">RIT Kottayam</h3>
+            <span class="instagram-handle">@rit_kottayam_official</span>
+            <p class="instagram-desc">Keep track of the official campus updates, academic schedules, research project milestones, and notices.</p>
+            <div class="instagram-stats">
+              <div class="stat-item">
+                <span class="stat-val">3.5k</span>
+                <span class="stat-lbl">Followers</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-val">95</span>
+                <span class="stat-lbl">Posts</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-val">12</span>
+                <span class="stat-lbl">Following</span>
+              </div>
+            </div>
+            <a href="https://instagram.com/rit_kottayam_official" target="_blank" rel="noopener noreferrer" class="action-btn instagram-btn">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-right:0.25rem;">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+              Follow Official
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Campus Culture Hotspots Section -->
+    <section aria-label="Campus Hotspots" class="glass-panel animate-slide-up delay-4" style="margin-bottom: 5rem;">
+      <div class="card-header-pattern"></div>
+      <div class="hotspots-card-body">
+        <h2 class="font-display text-gradient" style="font-size: 2rem; margin-bottom: 1.5rem; text-align: center;">Interactive Campus hotspots</h2>
+        
+        <div class="hotspot-layout">
+          <!-- Hotspot Tabs list -->
+          <div class="tabs-sidebar" role="tablist" aria-label="Campus Hotspots navigation">
+            <button class="tab-btn hotspot-tab-btn active" role="tab" aria-selected="true" aria-controls="hotspot-woods" data-hotspot="woods">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2L2 22h20L12 2z"></path>
+              </svg>
+              The Woods
+            </button>
+            <button class="tab-btn hotspot-tab-btn" role="tab" aria-selected="false" aria-controls="hotspot-canteen" data-hotspot="canteen">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+              </svg>
+              Campus Canteen
+            </button>
+            <button class="tab-btn hotspot-tab-btn" role="tab" aria-selected="false" aria-controls="hotspot-steps" data-hotspot="steps">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 22v-4h4v-4h4v-4h4v-4h4V2"></path>
+              </svg>
+              Main Block Steps
+            </button>
+            <button class="tab-btn hotspot-tab-btn" role="tab" aria-selected="false" aria-controls="hotspot-oat" data-hotspot="oat">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M12 8v8M8 12h8"></path>
+              </svg>
+              Open Air Theatre (OAT)
+            </button>
+          </div>
+
+          <!-- Hotspot Details Container -->
+          <div class="hotspot-details-container">
+            <!-- Woods Detail -->
+            <div id="hotspot-woods" class="hotspot-detail active" role="tabpanel">
+              <span class="hotspot-tag">Nature & Peace</span>
+              <h3 class="hotspot-card-title">The Woods Hangout</h3>
+              <div class="hotspot-img-wrapper">
+                <img class="hotspot-img" src="assets/campus_woods.png" alt="Shady trees and rustic benches in the woods">
+              </div>
+              <p class="hotspot-desc">Tucked between the department blocks is RIT's famous woods. Shaded by high trees and scattered rustic benches, it serves as the center for political debates, student discussions, group study, and music jam sessions during leisure hours.</p>
+              
+              <div class="hotspot-activities">
+                <h4>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Popular Student Activities
+                </h4>
+                <ul class="activity-list">
+                  <li class="activity-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    Acoustic Guitar Sessions
+                  </li>
+                  <li class="activity-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    Interactive Debate Circles
+                  </li>
+                  <li class="activity-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    Quiet Reading Hours
+                  </li>
+                  <li class="activity-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    Group Assignment Prep
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Canteen Detail -->
+            <div id="hotspot-canteen" class="hotspot-detail" role="tabpanel">
+              <span class="hotspot-tag">Culinary Hub</span>
+              <h3 class="hotspot-card-title">Campus Canteen</h3>
+              <div class="hotspot-img-wrapper">
+                <!-- Fallback to our assets block since canteen is not generated -->
+                <img class="hotspot-img" src="assets/hostel_life.png" alt="Students sitting and talking in canteen space">
+              </div>
+              <p class="hotspot-desc">Offering tasty, budget-friendly traditional Kerala dishes, snacks, and refreshing juices, the RIT Canteen is the busiest spot on campus. It's the place where friendships are formed over hot tea and parotta.</p>
+              
+              <div class="hotspot-activities">
+                <h4>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Popular Student Activities
+                </h4>
+                <ul class="activity-list">
+                  <li class="activity-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    Evening Tea & Snacks (Kadi)
+                  </li>
+                  <li class="activity-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    Celebrating Exam Completions
+                  </li>
+                  <li class="activity-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    Quick Project Discussions
+                  </li>
+                  <li class="activity-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    Unit Committee Gatherings
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Steps Detail -->
+            <div id="hotspot-steps" class="hotspot-detail" role="tabpanel">
+              <span class="hotspot-tag">Heritage Spots</span>
+              <h3 class="hotspot-card-title">Main Block Steps</h3>
+              <div class="hotspot-img-wrapper">
+                <img class="hotspot-img" src="assets/campus_main_block.png" alt="RIT Kottayam Main Steps leading to the block">
+              </div>
+              <p class="hotspot-desc">The grand flight of steps at the entrance of the Main Block is more than just access. It's the standard spot for graduation group photos, festival dance performance setups, welcoming first-year students, and student protests/speeches.</p>
+              
+              <div class="hotspot-activities">
+                <h4>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Popular Student Activities
+                </h4>
+                <ul class="activity-list">
+                  <li class="activity-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    Class & Group Photo Sessions
+                  </li>
+                  <li class="activity-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    Campaign Speeches & Protests
+                  </li>
+                  <li class="activity-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    Festival Performance Backdrops
+                  </li>
+                  <li class="activity-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    Relaxing after college hours
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- OAT Detail -->
+            <div id="hotspot-oat" class="hotspot-detail" role="tabpanel">
+              <span class="hotspot-tag">Cultural Center</span>
+              <h3 class="hotspot-card-title">Open Air Theatre</h3>
+              <div class="hotspot-img-wrapper">
+                <img class="hotspot-img" src="assets/college_fest.png" alt="Crowd gathered at Open Air Theatre during a fest">
+              </div>
+              <p class="hotspot-desc">The Open Air Theatre (OAT) is where RIT's soul comes alive. Hosting fests, drama events, technical project expos, and national day celebrations, the circular tiered steps fill with hundreds of chanting students in high spirit.</p>
+              
+              <div class="hotspot-activities">
+                <h4>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Popular Student Activities
+                </h4>
+                <ul class="activity-list">
+                  <li class="activity-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    Dyuthi DJ & Live Concert Nights
+                  </li>
+                  <li class="activity-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    Street Play & Skit Showcases
+                  </li>
+                  <li class="activity-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    College Union Inaugurations
+                  </li>
+                  <li class="activity-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                    Flashmobs and Dance fusions
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Standardized Footer -->
+  <footer class="footer-panel">
+    <div class="container">
+      <a href="https://rit-sfi.pages.dev" class="footer-logo" aria-label="SFI RIT Kottayam Portal Home">
+        <span class="footer-logo-badge">SFI</span>
+        <span class="footer-logo-text">RIT Kottayam Unit</span>
+      </a>
+      
+      <div class="footer-creators">
+        <div class="creator-pill">
+          <span class="creator-label">Creators & Developers</span>
+          <div class="creator-divider"></div>
+          <div class="creator-names">
+            <a href="https://instagram.com/b_k.dev" target="_blank" rel="noopener noreferrer">Bhagath Krishnan</a>
+            <span>&bull;</span>
+            <a href="https://instagram.com/_aravind_g_098" target="_blank" rel="noopener noreferrer">G.Aravind</a>
+            <span>&bull;</span>
+            <a href="https://instagram.com/n_nd_k_sh_r_g23" target="_blank" rel="noopener noreferrer">Nandakishore.G</a>
+            <span>&bull;</span>
+            <a href="https://instagram.com/si_r_i__n" target="_blank" rel="noopener noreferrer">Sirin J Devassia</a>
+          </div>
+        </div>
+      </div>
+      
+      <p class="footer-copy">&copy; 2026 SFI RIT Kottayam. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
